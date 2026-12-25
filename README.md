@@ -1,5 +1,6 @@
-# AIVA
-Created an AI Voice Assistant (AIVA) that should act as a therapist/friend/diary to help the user with their thoughts.
+# ARIAA (Formerly AIVA)
+Originally: Created an AI Voice Assistant (AIVA) that should act as a therapist/friend/diary to help the user with their thoughts.
+New name is Automated Reasoning Intelligent Agent Assistant that should work as an ai assistant that can actively transfer to different devices and automatically conduct tasks for you like an assistant.
 
 In order to use pyttsx3 on MacOS, do: "pip install py3-tts"
 
