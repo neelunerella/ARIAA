@@ -58,7 +58,7 @@ def read_note():
     
 def main():
     speak("Hello, my name is AIVA. Your Artificial Intelligence Voice Assistant. How can I help you?")
-    emotionDet = EmoModelWrapper("models/emoModel.keras", "tokenizer.joblib", "label_encoder.joblib", 100)
+    emotionDet = EmoModelWrapper("models/emoModel.keras", "models/tokenizer.joblib", "models/label_encoder.joblib", 100)
     while True:
         command = listen().lower()
         prediction = emotionDet.predict([command])
