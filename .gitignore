@@ -2,3 +2,5 @@
 /venv-arm64/
 /AIVA.v1/__pycache__/
 .DS_Store
+.env
+*.pyc
